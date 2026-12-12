@@ -6,6 +6,12 @@ An n8n workflow that turns a simple lead form into an AI sales assistant. When a
 
 Built by **Zefa Studio** as a ready-to-use template.
 
+## Demo video
+
+<a href="demo/demo.mp4"><img src="demo/poster.jpg" width="300" alt="AI Lead Qualifier demo video"></a>
+
+▶️ [Watch the 40-second demo](demo/demo.mp4)
+
 ---
 
 ## How it works
